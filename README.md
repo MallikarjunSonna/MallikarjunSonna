@@ -1,22 +1,28 @@
-# Hey, I'm Mallikarjun 👋
+## Mallikarjun Sonna
 
-**AI Engineer** building production LLM systems: AI agents, agentic workflows, RAG and real-time voice AI. Based in Bengaluru, India.
+AI Engineer in Bengaluru. I build LLM systems that hold up in production: agents that call real tools, retrieval that returns the right answer, and voice pipelines where every 100 ms matters.
 
-## 🚀 What I work on
+Civil engineer by degree. Moved into AI by building things, and never stopped.
 
-- **Production AI agents** for voice and chat: real-time voice agents (STT → LLM → TTS), tool calling with MCP, and multi-provider LLM setups.
-- **RAG systems**: hybrid search (vector + BM25), evaluation and guardrails.
-- **YouTube automation agent**: a LangGraph multi-agent pipeline that runs the *What If Cosmos* channel end to end: script, voice, visuals and upload.
-- **BizBot India**: an agentic GST compliance assistant for Indian SMBs (RAG + tool-calling agents).
+### What I work on
 
-## 🛠️ Stack
+- Real-time voice and chat agents: streaming STT, LLM and TTS, turn-taking, interruptions, telephony
+- Retrieval: hybrid vector + keyword search, evaluation, guardrails
+- Agent systems with LangGraph and MCP, from prototype to production
 
-**AI:** LangGraph · LangChain · MCP · RAG · OpenAI / Anthropic / open-source LLMs · LiveKit
+### Side projects
 
-**Backend:** Python · FastAPI · PostgreSQL + pgvector · Redis · REST APIs · WebSockets
+- **What If Cosmos**: a LangGraph pipeline that writes, voices, edits and uploads YouTube videos on its own. Live.
+- **BizBot India**: a GST compliance assistant for Indian small businesses.
 
-**Infra:** Docker · Kubernetes · AWS · CI/CD
+### Stack
 
-## 🤝 Connect
+Python, FastAPI, LangGraph, LangChain, MCP, PostgreSQL / pgvector, Redis, Docker, Kubernetes, AWS
 
-LinkedIn → [linkedin.com/in/mallikarjuncs](https://www.linkedin.com/in/mallikarjuncs)
+### How I think about it
+
+Most AI wins come from better retrieval, evaluation and system design, not from bigger models.
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/mallikarjuncs)
