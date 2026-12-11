@@ -20,7 +20,9 @@
 ## 🛠️ Stack
 
 **AI:** LangGraph · LangChain · MCP · RAG · OpenAI / Anthropic / open-source LLMs · LiveKit · Deepgram · ElevenLabs
+
 **Backend:** Python · FastAPI · PostgreSQL + pgvector · Redis · REST APIs · WebSockets
+
 **Infra:** Docker · Kubernetes · AWS (SQS) · Jenkins CI/CD
 
 ## 🤝 Connect
