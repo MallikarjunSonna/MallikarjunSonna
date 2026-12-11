@@ -1,9 +1,6 @@
 ## Mallikarjun Sonna
 
 AI Engineer in Bengaluru. I build LLM systems that hold up in production: agents that call real tools, retrieval that returns the right answer, and voice pipelines where every 100 ms matters.
-
-Civil engineer by degree. Moved into AI by building things, and never stopped.
-
 ### What I work on
 
 - Real-time voice and chat agents: streaming STT, LLM and TTS, turn-taking, interruptions, telephony
